@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>No Food Waste! - Export Compliance Documentation</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        .container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #34495e;
+            margin-top: 30px;
+            border-left: 4px solid #3498db;
+            padding-left: 15px;
+        }
+        h3 {
+            color: #2c3e50;
+            margin-top: 25px;
+        }
+        .app-info {
+            background-color: #ecf0f1;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        .app-info strong {
+            color: #2c3e50;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background-color: white;
+        }
+        th, td {
+            border: 1px solid #bdc3c7;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #3498db;
+            color: white;
+            font-weight: bold;
+        }
+        tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+        .compliance-box {
+            background-color: #d5f4e6;
+            border: 2px solid #27ae60;
+            padding: 20px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        .compliance-box h3 {
+            color: #27ae60;
+            margin-top: 0;
+        }
+        .algorithm-list {
+            background-color: #fff3cd;
+            border: 1px solid #ffeaa7;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 15px 0;
+        }
+        .conclusion {
+            background-color: #e8f4fd;
+            border: 2px solid #3498db;
+            padding: 20px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        .conclusion h3 {
+            color: #3498db;
+            margin-top: 0;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin: 8px 0;
+        }
+        .highlight {
+            background-color: #fff3cd;
+            padding: 2px 4px;
+            border-radius: 3px;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 2px solid #ecf0f1;
+            color: #7f8c8d;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>EXPORT COMPLIANCE DOCUMENTATION</h1>
+        <h2>No Food Waste! App</h2>
+
+        <div class="app-info">
+            <h3>App Information</h3>
+            <p><strong>App Name:</strong> No Food Waste!</p>
+            <p><strong>Bundle ID:</strong> com.siwoojung.fridgeflow</p>
+            <p><strong>Version:</strong> 1.0.0</p>
+            <p><strong>Platform:</strong> iOS (Flutter)</p>
+        </div>
+
+        <h2>ENCRYPTION USAGE SUMMARY</h2>
+        <p>This application uses standard encryption algorithms for the following purposes:</p>
+
+        <h3>1. Receipt Validation and In-App Purchase Security</h3>
+        <ul>
+            <li><strong>ECDSA P-256 (prime256v1)</strong> digital signatures for Apple receipt verification</li>
+            <li><strong>SHA-256</strong> hashing for data integrity verification</li>
+            <li><strong>JWT (JSON Web Tokens)</strong> for secure transaction validation</li>
+            <li><strong>Base64 encoding/decoding</strong> for data transmission</li>
+        </ul>
+
+        <h3>2. User Authentication and Data Security</h3>
+        <ul>
+            <li><strong>JWT tokens</strong> for user authentication through Supabase</li>
+            <li><strong>HTTPS/TLS</strong> for all network communications</li>
+            <li><strong>Standard SSL/TLS protocols</strong> for secure data transmission</li>
+        </ul>
+
+        <h3>3. Data Storage and Local Security</h3>
+        <ul>
+            <li><strong>Standard encryption</strong> provided by iOS for local data storage</li>
+            <li><strong>Secure keychain</strong> usage for sensitive data storage</li>
+        </ul>
+
+        <h2>TECHNICAL IMPLEMENTATION DETAILS</h2>
+
+        <h3>Backend Services (Node.js/TypeScript)</h3>
+        <ul>
+            <li><strong>ECDSA P-256</strong> for Apple receipt signature verification</li>
+            <li><strong>SHA-256</strong> for cryptographic hashing</li>
+            <li><strong>Web Crypto API</strong> for standard cryptographic operations</li>
+            <li><strong>X.509 certificate</strong> parsing and validation</li>
+        </ul>
+
+        <h3>Flutter Application</h3>
+        <ul>
+            <li><strong>Supabase Flutter SDK</strong> for authentication (uses standard HTTPS/TLS)</li>
+            <li><strong>In-App Purchase</strong> framework (uses Apple's standard encryption)</li>
+            <li><strong>Standard Dart/Flutter</strong> cryptographic libraries</li>
+            <li><strong>No custom encryption algorithms</strong> implemented</li>
+        </ul>
+
+        <div class="compliance-box">
+            <h3>COMPLIANCE STATEMENT</h3>
+            <p><strong>This application complies with export regulations because:</strong></p>
+            <ol>
+                <li><strong>Standard Algorithms Only:</strong> All encryption algorithms used are standard, publicly available algorithms that are widely accepted by international standard bodies (NIST, IEEE, IETF, ITU).</li>
+                <li><strong>No Proprietary Encryption:</strong> The application does not implement any proprietary, custom, or non-standard encryption algorithms.</li>
+                <li><strong>Standard Purposes:</strong> Encryption is used only for standard purposes:
+                    <ul>
+                        <li>Secure authentication and user sessions</li>
+                        <li>Data integrity verification</li>
+                        <li>Secure network communications</li>
+                        <li>Receipt validation for in-app purchases</li>
+                    </ul>
+                </li>
+                <li><strong>Industry Standard Implementation:</strong> All cryptographic operations use well-established, industry-standard libraries and protocols.</li>
+                <li><strong>No Export Restrictions:</strong> The encryption used does not require special export licensing as it consists entirely of standard algorithms available in public libraries.</li>
+            </ol>
+        </div>
+
+        <h2>ALGORITHMS USED</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Algorithm</th>
+                    <th>Purpose</th>
+                    <th>Standard Body</th>
+                    <th>Export Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>ECDSA P-256</td>
+                    <td>Digital signatures</td>
+                    <td>NIST FIPS 186-4</td>
+                    <td>Standard</td>
+                </tr>
+                <tr>
+                    <td>SHA-256</td>
+                    <td>Cryptographic hashing</td>
+                    <td>NIST FIPS 180-4</td>
+                    <td>Standard</td>
+                </tr>
+                <tr>
+                    <td>JWT</td>
+                    <td>Token-based authentication</td>
+                    <td>RFC 7519 (IETF)</td>
+                    <td>Standard</td>
+                </tr>
+                <tr>
+                    <td>HTTPS/TLS</td>
+                    <td>Network security</td>
+                    <td>RFC 8446 (IETF)</td>
+                    <td>Standard</td>
+                </tr>
+                <tr>
+                    <td>Base64</td>
+                    <td>Data encoding</td>
+                    <td>RFC 4648 (IETF)</td>
+                    <td>Standard</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="conclusion">
+            <h3>CONCLUSION</h3>
+            <p>No Food Waste! uses only standard, internationally recognized encryption algorithms for legitimate business purposes. The application does not implement any encryption that would require special export licensing or compliance documentation beyond standard export regulations.</p>
+            <p><strong>All encryption usage is limited to standard authentication, data integrity, and secure communication purposes that are already available in standard libraries and operating systems.</strong></p>
+        </div>
+
+        <div class="footer">
+            <p><strong>Document Prepared:</strong> October 2025</p>
+            <p><strong>App Version:</strong> 1.0.0</p>
+            <p><strong>Compliance Status:</strong> Standard encryption only - No special export restrictions apply</p>
+        </div>
+    </div>
+</body>
+</html>
